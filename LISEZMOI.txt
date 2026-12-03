@@ -1,0 +1,4 @@
+1. Crée un dépôt GitHub vide, envoie-y TOUT le contenu de ce dossier (y compris le dossier .github).
+2. Onglet Actions > "Build APK" > Run workflow (ou attends le lancement automatique après l'envoi).
+3. Quand c'est vert (2-4 min), ouvre l'exécution > Artifacts > codes-secrets-apk (zip contenant app-debug.apk).
+4. Sur le téléphone : ouvre l'APK, autorise "Installer des applis inconnues" pour ton navigateur/gestionnaire de fichiers.
